@@ -1,0 +1,53 @@
+# Список пользователей для первого аккаунта
+# По одному username на строку
+# Можно использовать @username или просто username
+# Строки, начинающиеся с #, игнорируются
+
+@samurai838
+@whitekalin
+@neVodoKanal
+@dabushma
+@vuuxxxx
+@level_soun
+@hhattii
+@Filliet
+@p1ato_n
+@falsiis
+@Sergey_reshetnikovst
+@liisss1_1
+@ipiummmm
+@leadayung
+@astorioz
+@osee1312
+@ziiiiima1
+@Chapsi
+@p7ay3r5r735
+@kunemperon
+@mierdakavboyski
+@ant_aov
+@awentls
+@timashesha
+@padonokfashi0n
+@utGozhh
+@Dmitry_GanG
+@mlkdmlkd
+@no_aal
+@ketsIII27
+@wake9119119
+@mortyy057
+@Timaryxd
+@slishkaa
+@Sieoopi34
+@meyerrrholdddb
+@bigboislatt
+@beartheking625
+@Akmal_K1
+@el0947
+@ssoncheeeeess
+@StyleFusioon
+@baby_vikysha
+@herholymary
+@qetric
+@ww1_qp
+@westwoodlll
+@asyadanon

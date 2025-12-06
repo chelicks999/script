@@ -1,0 +1,46 @@
+# Список пользователей для рассылки
+# По одному пользователю на строку
+# Можно использовать @username или просто username
+# Строки, начинающиеся с #, игнорируются
+
+
+@p1ch8
+@Blurmow63
+@no_more_excuses_KyleRich
+@VOT_ONO_bro
+@CMEPTbAQUARIOTKROBb
+@samurai838
+@whitekalin
+@neVodoKanal
+@dabushma
+@vuuxxxx
+@level_soun
+@hhattii
+@Filliet
+@p1ato_n
+@falsiis
+@Sergey_reshetnikovst
+@liisss1_1
+@ipiummmm
+@leadayung
+@astorioz
+@osee1312
+@ziiiiima1
+@Chapsi
+@p7ay3r5r735
+@kunemperon
+@mierdakavboyski
+@ant_aov
+@awentls
+@timashesha
+@padonokfashi0n
+@utGozhh
+@Dmitry_GanG
+@mlkdmlkd
+@no_aal
+@ketsIII27
+@wake9119119
+@mortyy057
+@Timaryxd
+@slishkaa
+@Sieoopi34
